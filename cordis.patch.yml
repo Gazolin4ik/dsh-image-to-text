@@ -1,0 +1,11 @@
+- insert:
+    - id: image-to-text
+      name: '@local/image-to-text'
+      config:
+        visionProvider: apinet
+        visionModel: deepseek-flash
+        textOnlyProviders:
+          - compute-cheap
+        maxTokens: 8192
+        reasoningEffort: off
+        concurrency: 8

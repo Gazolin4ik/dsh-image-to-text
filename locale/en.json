@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Image to text",
+    "description": "Describes images with a vision model so text-only models can understand them."
+  }
+}
